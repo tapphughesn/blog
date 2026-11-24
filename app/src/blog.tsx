@@ -87,7 +87,7 @@ function Blog() {
         </p>
           <br/>
         <p>
-          If you'd like to be notified about my (free) posts, you can subscribe:
+          If you'd like to be notified about my posts, you can subscribe:
         </p>
         <SubscribeComponent />
       </div>
