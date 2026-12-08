@@ -18,12 +18,6 @@ const backend = defineBackend({
   blogNotifier,
 });
 
-// Recreate the missing API key after recovering the failed CloudFormation rollback.
-// Remove this override after a successful deployment, then deploy again.
-backend.data.resources.cfnResources.cfnApiKey?.overrideLogicalId(
-  'RecoverApiKey20261207'
-);
-
 // -------------------------
 // subscriberHandler Lambda
 // -------------------------
